@@ -1,0 +1,140 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    color: #222;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+}
+
+.site-header {
+    text-align: center;
+    background: #2055c6;
+    color: #fff;
+    padding: 30px 20px;
+}
+
+.foto-diri {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 3px solid #fff;
+    margin-bottom: 10px;
+    object-fit: cover;
+    /* INI YANG PENTING */
+}
+
+h1,
+h2 {
+    margin-bottom: 12px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+th,
+td {
+    border: 1px solid #ccc;
+    padding: 10px;
+}
+
+th {
+    background: #fcfcfc;
+    text-align: left;
+}
+
+.kontak ul {
+    list-style: none;
+}
+
+.kontak a {
+    color: #0066cc;
+    text-decoration: none;
+}
+
+.kontak a:hover {
+    text-decoration: underline;
+}
+
+.aksi button {
+    margin-right: 10px;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    background: #2055c6;
+    color: #fff;
+    transition: background 0.3s;
+}
+
+.aksi button:hover {
+    background: #4d4d4d;
+}
+
+.site-footer {
+    text-align: center;
+    padding: 20px;
+    background: #ffffff;
+    margin-top: 30px;
+}
+
+body.dark-mode {
+    background: #000;
+    color: #fff;
+}
+
+
+/* Tabel ikut berubah */
+
+body.dark-mode table {
+    background: #111;
+    color: #fff;
+    border-color: #555;
+}
+
+body.dark-mode th {
+    background: #222;
+}
+
+
+/* Footer ikut berubah */
+
+body.dark-mode .site-footer {
+    background: #000;
+    color: #fff;
+}
+
+
+/* Header tetap sama atau ubah sesuai keinginan */
+
+body.dark-mode .site-header {
+    background: #2055c6;
+    color: white;
+}
+
+
+/* Link tetap terlihat jelas */
+
+body.dark-mode a {
+    color: #66aaff;
+}
+
+body,
+table,
+.site-footer,
+.site-header {
+    transition: background 0.3s ease, color 0.3s ease;
+}
